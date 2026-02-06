@@ -29,10 +29,11 @@ dependencies = [
     "supermemory>=3.1.0",
     "typing-extensions>=4.0.0",
     "requests>=2.25.0",
+    "urllib3>=2.6.3; python_version >= \"3.9\"",
 ]
 
 [project.optional-dependencies]
-async = ["aiohttp>=3.8.0"]
+async = ["aiohttp>=3.13.3; python_version >= \"3.9\""]
 
 [dependency-groups]
 dev = [
